@@ -1,0 +1,8 @@
+# Don't send these to Docker — keeps builds fast and images clean
+target/
+.git/
+.idea/
+*.iml
+.vscode/
+README.md
+docker-compose.yml
